@@ -4,7 +4,7 @@ I’m a frontend engineer with 2+ years of experience building scalable and user
 
 - 🔭 Currently looking for frontend roles in the UK (YMS visa – eligible to work without sponsorship)
 - ✨ Passionate about productivity tools, personal growth apps, and creative UI systems
-- 🛠️ Current projects: [MonthlyGrow](https://monthly-grow.vercel.app) · [Leaf](http://leafassistant.com)
+- 🛠️ Current projects: [MonthlyGrow](https://monthly-grow.vercel.app) · [SyncTrip](https://github.com/sol-namoo/syncTrip)
 - 🧠 Exploring AI-assisted UX and low-friction design flows
 - 🗣️ Languages: Korean (native), English (fluent), Chinese & Japanese (basic)
 
